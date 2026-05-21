@@ -1,14 +1,14 @@
 {
   "name": "@openclaw/acpx",
   "version": "2026.5.7-gateroom.2",
-  "description": "Gateroom-pinned fork of @openclaw/acpx with timeoutSeconds disabled (>=0, default 0) and claude-agent-acp pointed at robobryce/claude-agent-acp (sawResult + outstanding-task gates)",
+  "description": "Gateroom-pinned fork of @openclaw/acpx with timeoutSeconds disabled (>=0, default 0) and claude-agent-acp pointed at brycelelbach-private/gateroom-claude-agent-acp (sawResult + outstanding-task gates)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/robobryce/openclaw-acpx"
+    "url": "https://github.com/brycelelbach-private/gateroom-openclaw-acpx"
   },
   "type": "module",
   "dependencies": {
-    "@agentclientprotocol/claude-agent-acp": "github:robobryce/claude-agent-acp#main",
+    "@agentclientprotocol/claude-agent-acp": "github:brycelelbach-private/gateroom-claude-agent-acp#main",
     "@zed-industries/codex-acp": "0.13.0",
     "acpx": "0.6.1"
   },
